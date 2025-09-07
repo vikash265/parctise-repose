@@ -1,0 +1,58 @@
+.div-nav{
+  background: grey;
+}
+
+
+.nav-ul{
+  text-decoration: none;
+  list-style: none;
+  display: flex;
+  /* padding: 4px 4px 4px 4px; */
+ }
+
+.nav-ul li{
+  padding: 4px;
+  color: white;
+ }
+.nav-ul li a{
+  color: white;
+}
+.nav-ul li a::before{
+  color: white;
+}
+.nav-ul li a:hover{
+  color: blue;
+  /* background: black; */
+}
+.footer-div{
+  position: absolute;
+  bottom: 0;
+  background: lightslategrey;
+  width: 100%;
+}
+
+.main-form-div{
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+}
+
+.main-form-div form{
+  /* background-color: darkgray; */
+  /* border-radius: 2px; */
+  /* border: solid 2px black; */
+  padding: 10px;
+ }
+.input-box{
+  width: 200px;
+  padding: 10px;
+  border-radius: 3px;
+  border: transparent;
+  margin: 10px;
+  background-color: aliceblue;
+}
+
+.main-login{
+  text-align:center;
+  justify-content: center;
+}
