@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* background-color: #353935; */
+  color: white;
+  font-family: NHaasGrotesKDsPro-65MD !important;
+}
+
+.he {
+  height: auto !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+
+#cardimg {
+  height: 10rem !important;
+  width: auto !important;
+  padding: 8px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.text {
+  display: inline;
+  width: 90%;
+}
+
+.read-or-hide {
+  color: rgb(192, 192, 192);
+  cursor: pointer;
+}
+
+.css-1toxriw-MuiList-root-MuiMenu-list {
+  background: #212529 !important;
+}
+
+.card_details .bg-light {
+  background: #212529 !important;
+}
+
+.profleImage {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 4rem;
+  border: 2px solid;
+}
+
+.profileinput {
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-top: 35px;
+}
+
+/* Default styling */
+.smalltrash {
+  display: none;
+}
+
+/* When screen width is 600px or less */
+@media (max-width: 600px) {
+  .smalltrash {
+    display: block;
+  }
+
+  .largetrash {
+    display: none;
+  }
+}
+
+/* When screen width is between 601px and 1024px */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .largetrash {
+    display: block;
+  }
+}
+
+/* When screen width is greater than 1024px */
+@media (min-width: 1025px) {
+  .largeicon {
+    display: none;
+  }
+}
+
+
+.portalrootsuccess {
+  top: 96px;
+  position: absolute;
+  z-index: 10;
+  right: 10px;
+  background: mediumseagreen;
+  width: 30%;
+  padding: 2px 2px 7px 7px;
+  height: 10vh;
+  align-items: center;
+  text-align: center;
+  border-radius: 4px;
+  border-left: 5px solid green;
+  border-bottom: 5px solid green;
+
+}
+
+.portalclose {
+  position: absolute;
+  font-size: 21px;
+  color: red;
+  right: -7px;
+  top: -14px;
+}
+
+.portalcheck {
+  position: absolute;
+  left: 13px;
+  /* top: 21px; */
+  font-size: 23px;
+  transition: 0.3s;
+  transform: translateY(20px);
+}
+
+.portalmsg {
+  position: absolute;
+  left: 50px;
+  top: 24px;
+  font-size: 18px;
+  transition: 0.3s;
+  transform: unset;
+}
+
+.closes {
+  background: rgb(209, 30, 30);
+  border-radius: 34px;
+  width: 27px;
+  height: 28px;
+}
+
+.isEditable {
+  cursor: pointer;
+}
+
+.isNotEditable {
+  cursor: not-allowed;
+}
+
+.portalrootsuccess.show {
+  animation: show-slide 5s ease forwards;
+}
+
+.portalrootsuccess.hide {
+
+  animation: hide-slide 2s ease forwards;
+}
+
+@keyframes show-slide {
+  0% {
+    transform: translateX(90%);
+  }
+
+  40% {
+    transform: translateX(-10%);
+  }
+
+  70% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-10px);
+  }
+}
+
+@keyframes hide-slide {
+  0% {
+    transform: translateX(-10px);
+    display: none;
+
+  }
+
+  40% {
+    transform: translateX(-10%);
+
+  }
+
+  80% {
+    transform: translateX(-10%);
+  }
+
+  100% {
+    transform: translateX(100%);
+    display: none;
+
+  }
+}
