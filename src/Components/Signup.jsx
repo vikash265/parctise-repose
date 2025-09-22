@@ -3,7 +3,7 @@ import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 function Signup() {
 
-    toast.configure();
+    
     const [inputData, setInputData] = useState(
         {
             firstname:'',
@@ -61,7 +61,7 @@ function Signup() {
                 <input className='input-box' type="password" name="password" value={inputData.password} onChange={(e)=>onChange(e)} placeholder='Enter password...' />
             </div>
             <div>
-                <button type="button" onClick={()=>handelSubmit()}>Submit</button>
+                <button  className="login-btn"type="button" onClick={()=>handelSubmit()}>Signup</button><br/>
                 <span><Link to={'/login'}>Login...?</Link></span>
             </div>
         </form>

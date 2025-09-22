@@ -8,14 +8,17 @@ import Profile from './Components/Profile'
 import Footer from './Components/Footer'
 import Signup from './Components/Signup'
 import Login from './Components/Login'
+
+import AddProducts from './Components/AddProducts'
 function App() {
   return (
     <>
+    <div className='wraper'>
        <Nav/>
-      <div>
+      <div className='content'>
         <Routes>
           <Route path='/Produts' element={<Home/>}/>
-          <Route path='/Add' element={<Home/>}/>
+          <Route path='/AddProduct' element={<AddProducts/>}/>
           <Route path='/Update' element={<Update/>}/>
           <Route path='/Logout' element={<Logout/>}/>
           <Route path='/Profile' element={<Profile/>}/>
@@ -23,9 +26,9 @@ function App() {
           <Route path='/login' element = {<Login/>}/>
         </Routes>
         </div>
-        <div>
-          <Footer/>
-        </div>
+        <Footer/>
+          
+      </div>
         
      </>
   )

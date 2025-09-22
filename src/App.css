@@ -4,10 +4,11 @@
 
 
 .nav-ul{
-  text-decoration: none;
-  list-style: none;
-  display: flex;
-  /* padding: 4px 4px 4px 4px; */
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    padding: 11px 4px 4px 4px;
  }
 
 .nav-ul li{
@@ -16,22 +17,29 @@
  }
 .nav-ul li a{
   color: white;
+  text-decoration: none;
+  font-size: 20px;
 }
 .nav-ul li a::before{
   color: white;
 }
 .nav-ul li a:hover{
-  color: blue;
+  color: rgb(172, 172, 230);
   /* background: black; */
+}
+.flex-item{
+  align-items: flex-end;
+  margin-left: auto;
 }
 .footer-div{
   position: absolute;
-  bottom: 0;
+  bottom: 0px;
   background: lightslategrey;
   width: 100%;
+  overflow: hidden;
 }
 
-.main-form-div{
+.main-form-div, .main-add{
   width: 100%;
   text-align: center;
   justify-content: center;
@@ -47,7 +55,7 @@
   width: 200px;
   padding: 10px;
   border-radius: 3px;
-  border: transparent;
+  border: 1px solid rgb(184, 219, 250);
   margin: 10px;
   background-color: aliceblue;
 }
@@ -55,4 +63,55 @@
 .main-login{
   text-align:center;
   justify-content: center;
+}
+.login-btn, .Add-button{
+  width: 224px;
+  background-color: rgb(17, 201, 17);
+  cursor: pointer;
+  padding: 10px;
+  font-size: x-large;
+  font-weight: 900;
+  color: lavenderblush;
+  font-family: system-ui;
+
+}
+
+
+.logout{
+  background: transparent;
+    border: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-add{
+  display: flex;
+  justify-content: space-around;
+}
+.form-div{
+  border: 2px solid antiquewhite;
+  margin-top: 40px;
+}
+
+.error{
+  color: red;
+    font-size: 16px;
+    text-align: left;
+    padding-left: 11px;
+    display: block !important;
+}
+.errors{
+  border: 1px solid red;
+}
+.form-input{
+  margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-input > span{
+  display: none;
 }

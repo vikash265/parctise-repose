@@ -1,5 +1,8 @@
 import React, { useState } from 'react'
 import { useNavigate,Link } from 'react-router-dom';
+import { toast } from 'react-toastify';
+import "react-toastify/dist/ReactToastify.css";
+// toast.configure();
 
 function Login() {
     const [loginData,setLoginData] = useState({email:'',password:''})
@@ -18,7 +21,8 @@ function Login() {
         })
         const data = await response.json();
         if(data.status=='OK'){
-            localStorage.setItem("Token",data);
+            toast.success("successfully login....")
+            localStorage.setItem("Token",JSON.stringify(data));
             navigate('/');
         }
     }
@@ -32,7 +36,7 @@ function Login() {
                 <input className='input-box'type="text" name="password" placeholder='Enter password...' onChange={(e)=>onchangeHandel(e)}/>
             </div>
             <div>
-                <button type="button" onClick={()=>handelSubmit()}>Login</button>
+                <button className='Add-button' type="button" onClick={()=>handelSubmit()}>Login</button><br/>
             <span><Link to={'/Signup'}>Signup...?</Link></span>
 
             </div>
